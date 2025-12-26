@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gunjala Likhitha Sri - Resume</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1d2671, #c33764);
+            color: #ffffff;
+        }
+
+        .container {
+            width: 850px;
+            margin: 40px auto;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 18px;
+            color: #ffeb3b;
+            margin-bottom: 20px;
+        }
+
+        .contact {
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            border-left: 6px solid #ffeb3b;
+            padding-left: 12px;
+            margin-top: 30px;
+            color: #ffeb3b;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 13px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Gunjala Likhitha Sri</h1>
+    <div class="title">Computer Science Engineering Student</div>
+
+    <div class="contact">
+        📧 gunjalalikhithasri@gmail.com <br>
+        📞 9177817295 <br>
+        📍 Arugolanu, Bapulapadu Mandal, Krishna District
+    </div>
+
+    <h2>Career Objective</h2>
+    <p>
+        Enthusiastic Computer Science Engineering student seeking opportunities to develop
+        technical skills and gain hands-on experience while contributing to organizational success.
+    </p>
+
+    <h2>Education</h2>
+    <p><b>B.Tech – Computer Science Engineering</b><br>
+       Eluru College of Engineering <br>
+       2023 – 2027
+    </p>
+
+    <p><b>Intermediate (MPC)</b><br>
+       Sri Chaitanya Junior College <br>
+       2021 – 2022
+    </p>
+
+    <p><b>SSC (10th Standard)</b><br>
+       Viswakavi High School <br>
+       2020
+    </p>
+
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>Web Technologies: HTML, CSS</li>
+        <li>Database: MySQL (Basics)</li>
+    </ul>
+
+    <h2>Personal Details</h2>
+    <ul>
+        <li><b>Name:</b> Gunjala Likhitha Sri</li>
+        <li><b>Languages Known:</b> English, Telugu</li>
+    </ul>
+
+    <h2>Declaration</h2>
+    <p>
+        I hereby declare that the above information is true and correct to the best of my knowledge.
+    </p>
+
+    <footer>
+        © 2025 Gunjala Likhitha Sri
+    </footer>
+
+</div>
+
+</body>
+</html>
